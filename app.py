@@ -3,10 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import yfinance as yf
 import streamlit as st
-from scipy.stats import norm
 from fredapi import Fred
-from dotenv import load_dotenv
-import os
 
 st.set_page_config(page_title="Monte Carlo Simulator", layout="wide")
 st.title("Monte Carlo Stock Price Simulator")
