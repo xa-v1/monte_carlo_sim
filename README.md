@@ -2,7 +2,7 @@
 
 An interactive Monte Carlo simulator for equity price paths, built around Geometric Brownian Motion (GBM) with an optional regime-switching extension that conditions returns on the business cycle.
 
-[Demo](https://montecarlo0.streamlit.app)
+[Demo](https://montecarl0sim.streamlit.app)
 
 ## Overview
 
